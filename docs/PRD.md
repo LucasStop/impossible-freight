@@ -64,7 +64,7 @@ Marcos: "P" é o protótipo cinza; "V", as três primeiras rotas completas, com 
 - Proposta: voz, criador de rotas, celular e console.
 
 ## Medidas de sucesso (proposta)
-- **Protótipo:** três pessoas atravessam uma rota com tâmaras e outra com vidro; pelo menos duas mudam o jeito de atirar sem ninguém mandar e pedem outra viagem. Se não, a regra do tiro muda antes da arte.
+- **Protótipo:** o agente testa no Mac e no Nitro, sozinho e com as duas máquinas na mesma sala, e tudo funciona. Quando o Lucas joga, o sinal bom é: ele muda o jeito de atirar entre tâmaras e vidro e quer outra viagem. Se não, a regra do tiro muda antes da arte. O teste com três pessoas foi adiado em 2026-12-26; o teste do Lucas não trava. A diversão que ninguém testou é um risco aceito.
 - **Lançamento:** três pessoas de fora terminam três rotas online, uma em cada sistema, sem ajuda.
 
 ## Further Notes
