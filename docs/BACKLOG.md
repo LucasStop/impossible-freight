@@ -378,3 +378,5 @@ depende: us-18, us-20, arte
 Capa com o logo sobre arte do jogo, imagem do tiro empurrando a carroça, texto da página, instruções para abrir, aviso de privacidade e declaração de uso de IA.
 
 Aceite: página completa em rascunho, sem nada que lembre guerra, aprovada pelo Lucas antes de publicar.
+
+Mídia e divulgação (GIFs, banner, trailer, miniatura, devlog e conferência) seguem `docs/PUBLISH.md` da pasta `draft-take` do estúdio, fora deste repositório.
